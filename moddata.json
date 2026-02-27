@@ -2,7 +2,7 @@
   "version": "0.1",
   "name": "UniverseLib",
   "description": "Useful library used by Unity Explorer",
-  "authors": ["LukaSyntax"],
+  "authors": ["BlueDuck","yukieiji","sinai-dev"],
   "icon_url": "",
   "release": "https://github.com/not-so-sure/BlueDuck-UniverseLib/releases/download/v1/UniverseLib.dll",
   "isMod": false,
